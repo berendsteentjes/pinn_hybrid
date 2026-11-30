@@ -162,19 +162,19 @@ class MLP_ode_delay(nn.Module):
         
 class MLP_ode(nn.Module):
   def __init__(self,
-                 num_layers_conv,
-                 dim_hidden_conv,
+                 num_layers_2cxm,
+                 dim_hidden_2cxm,
                  dim_in=2,
                  dim_out=4,
-                 w0_conv = 10., w0_initial_conv = 10., use_bias = True,
+                 w0_2cxm = 10., w0_initial_2cxm = 10., use_bias = True,
                  final_activation = None):
         super(MLP_ode, self).__init__()
-        self.n_layers = num_layers_conv
-        self.n_units = dim_hidden_conv
+        self.n_layers = num_layers_2cxm
+        self.n_units = dim_hidden_2cxm
         self.n_inputs = dim_in
         self.neurons_out = dim_out
-        self.w0 = w0_conv
-        self.w0_initial = w0_initial_conv
+        self.w0 = w0_2cxm
+        self.w0_initial = w0_initial_2cxm
         self.use_bias = use_bias
         self.final_activation = final_activation
         self.net = self.__make_net()
