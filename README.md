@@ -12,4 +12,9 @@ The model 4_superposition is an attempt to have the ideal hyperparameters, such 
 The files new_model_tuning_2A to new_model_tuning_3B explain how the hyperparameter values implemented in the new_model notebooks are chosen. See the documentation.docx file for an overview.
 
 ## The thesis file 
-The thesis is included, in the state in which it is published in the TU/e library (meaning that there is no IEEE logo appearing in the page after the title page)
+The original and adjusted thesis files are included.
+
+The file "steentjes thesis.pdf" is the state of the thesis in which it was graded by the examination committee. 
+
+The file "thesis_ieee_with_addendum.pdf" is in the state in which it is published in the TU/e library (meaning that there is no IEEE logo appearing in the page after the title page, along with other adjustments mentioned in the Addendum on the last page.
+
